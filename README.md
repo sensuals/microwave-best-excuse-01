@@ -6,9 +6,10 @@
 
 One line a microwave says when the food comes out cold but the
 plate has been turning the whole time, written to
-`/output/entry.txt` by `main.py`. The butter did its three full
-minutes on the turntable and stayed firm, and the microwave
-lets the butter judge it for the heat that never arrived.
+`/output/entry.txt` by `main.py`. An egg exploded in this
+microwave once, and one incident was enough: now it spins
+your oatmeal for three full minutes and keeps the heat safely
+out of the blast radius.
 
 ## Run it
 

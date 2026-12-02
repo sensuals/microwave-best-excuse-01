@@ -1,16 +1,16 @@
 """Write the microwave's excuse to entry.txt.
 
-The excuse is one flat sentence. The butter did its full three
-minutes on the turntable and came out still firm, and the
-microwave lets the butter deliver the verdict on the heat that
-never arrived.
+The excuse is one flat sentence. An egg exploded in this
+microwave once, and one incident was enough: now it spins
+your oatmeal for three full minutes and keeps the heat
+safely out of the blast radius.
 """
 
 import os
 
 ENTRY = (
-    "Three minutes on my turntable and your butter is still firm "
-    "enough to judge me for the heat that never arrived."
+    "An egg exploded in me once, so I spin your oatmeal for "
+    "three minutes and keep the heat out of the blast radius."
 )
 OUTPUT_NAME = "entry.txt"
 
