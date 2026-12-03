@@ -6,10 +6,10 @@
 
 One line a microwave says when the food comes out cold but the
 plate has been turning the whole time, written to
-`/output/entry.txt` by `main.py`. An egg exploded in this
-microwave once, and one incident was enough: now it spins
-your oatmeal for three full minutes and keeps the heat safely
-out of the blast radius.
+`/output/entry.txt` by `main.py`. You set this microwave to
+Kitchen Timer, so it ran the full proud cycle anyway: it spun
+your instant noodles for two minutes, beeped proudly at the
+end, and the noodle brick stayed crunchy enough to hear.
 
 ## Run it
 
